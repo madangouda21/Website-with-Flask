@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madan Gouda | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="#hero" class="logo">Madan Gouda</a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Hi, I'm Madan Gouda</h1>
+                <p>Information Science & Engineering Student | Developer</p>
+                <div class="social-icons">
+                    <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="profile.jpg" alt="Profile" class="profile-pic">
+            </div>
+        </div>
+    </section>
+    
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I am passionate about coding, problem-solving, and building real-world applications. My expertise lies in web development and data analysis, with a keen interest in creating efficient and user-friendly solutions. I am a dedicated learner, always looking to expand my skill set and take on new challenges.</p>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Placement Support App</h3>
+                    <p>A web application to help students prepare for placements with mock tests, company-specific resources, and interview tips.</p>
+                    <a href="#" target="_blank" class="btn">View Project</a>
+                </div>
+                <div class="project-card">
+                    <h3>MacOS Style Calculator</h3>
+                    <p>A stylish and fully functional calculator built using HTML, CSS, and JavaScript, mimicking the look and feel of a MacOS calculator.</p>
+                    <a href="#" target="_blank" class="btn">View Project</a>
+                </div>
+                <div class="project-card">
+                    <h3>Data Analysis Tools</h3>
+                    <p>A collection of scripts and applications for data cleaning, visualization, and predictive modeling using Python libraries like Pandas and Matplotlib.</p>
+                    <a href="#" target="_blank" class="btn">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form id="contact-form" method="POST" action="/">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <div id="form-status"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Madan Gouda. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
